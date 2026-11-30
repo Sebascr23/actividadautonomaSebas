@@ -39,6 +39,10 @@ Funcionalidades del programa
 
 Diagramas de flujo
 
--El repositorio contiene los diagramas de flujo correspondientes a las funcionalidades para el desarrollo del generador seguro de contraseñas.
+-El repositorio contiene los diagramas de flujo correspondientes:
+
+Diagrama Numero 1: Representa el algoritmo del programa general, sin especificar , para el entendimiento de todo tipo de usuario.
+
+Diagrama Numero 2: Inicia desde la creación de la función, y especificando cada proceso del programa, para el entendimiento de la docente.
 
 
